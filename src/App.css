@@ -1,0 +1,109 @@
+/* background + center */
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #2b2b2b;
+  font-family: Arial, sans-serif;
+}
+
+/* small white card like photo */
+.card {
+  width: 320px;
+  background: #fff;
+  padding: 18px 18px 14px;
+  border: 1px solid #ddd;
+}
+
+/* spacing like photo */
+.field {
+  margin-bottom: 10px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+  color: #111;
+}
+
+/* section headers like "Gender", "Hobbies", "Role" */
+.sectionTitle {
+  font-weight: bold;
+  margin: 10px 0 4px;
+  color: #111;
+}
+
+/* input styling like photo */
+input[type="text"],
+select {
+  width: 100%;
+  padding: 5px 6px;
+  border: 1px solid #bfbfbf;
+  border-radius: 2px;
+  background: #fff;
+  color: #111;
+  font-size: 13px;
+}
+
+/* option rows */
+.option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 3px 0;
+  font-weight: normal;
+}
+
+/* red small box at right side of text inputs */
+.inputWrap {
+  position: relative;
+}
+
+.redBox {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 14px;
+  background: #d64545;
+  color: #fff;
+  font-size: 10px;
+  line-height: 14px;
+  text-align: center;
+  border-radius: 2px;
+}
+
+/* submit button like photo */
+.btn {
+  margin-top: 6px;
+  padding: 4px 10px;
+  border: 1px solid #bfbfbf;
+  background: #f1f1f1;
+  border-radius: 2px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.btn:hover {
+  background: #e8e8e8;
+}
+
+/* submit page */
+.submitTitle {
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+.submitText {
+  font-size: 13px;
+  line-height: 1.25;
+  margin-bottom: 10px;
+}
+
+.red {
+  color: #b10000;
+  font-weight: bold;
+}
